@@ -1,0 +1,5 @@
+{
+  "name": "ColorChallenge - 色彩敏感度挑战",
+  "description": "A web-based color sensitivity game designed for art students. Spot the subtly different color in a grid. Sharpen your eye for color, one pixel at a time.",
+  "requestFramePermissions": []
+}
